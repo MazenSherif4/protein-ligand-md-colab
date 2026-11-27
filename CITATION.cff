@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it as below."
-title: "MD_simulations1"
+title: "Protein-ligand molecular dynamics on Google Colab"
 authors:
   - family-names: "Sherif"
     given-names: "Mazen"
     affiliation: "Egypt-Japan University of Science and Technology (E-JUST)"
-repository-code: "https://github.com/MazenSherif4/MD_simulations1"
+repository-code: "https://github.com/MazenSherif4/protein-ligand-md-colab"
 license: MIT
 year: 2026
+doi: "10.5281/zenodo.24605937"

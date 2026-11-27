@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24605937.svg)](https://doi.org/10.5281/zenodo.24605937)
+
 # Protein–ligand molecular dynamics on Google Colab
 
 Molecular dynamics notebooks for protein–ligand systems using **OpenMM** with **AMBER** force fields,
